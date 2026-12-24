@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ChartPulse</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><img src="icons/32.png" width="22" height="22" alt=""><b>ChartPulse</b><a href="https://chartpulse.io/?utm_source=chrome-extension" target="_blank" rel="noopener">Open site</a></header>
+<input id="q" type="search" placeholder="Search a market: Apple, NIFTY, gold" aria-label="Search a market" autocomplete="off" spellcheck="false">
+<nav role="tablist"><button id="t-w" role="tab" aria-selected="true">Watchlist</button><button id="t-up" role="tab" aria-selected="false">Gainers</button><button id="t-down" role="tab" aria-selected="false">Losers</button></nav>
+<main id="list" aria-live="polite"><p class="msg">Loading prices…</p></main>
+<footer><a href="https://chartpulse.io/scanners/?utm_source=chrome-extension" target="_blank" rel="noopener">All scanners</a><span>Education only, not investment advice.</span></footer>
+<script src="popup.js"></script>
+</body>
+</html>
